@@ -1,0 +1,1455 @@
+{
+	"version":"1.3",
+"info":"[
+  {
+	\"symbol\": [
+	  \"l\"
+	],
+	\"type\": \"Ambi\",
+	\"showName\": \"Ambi\",
+	\"selling\": true,
+	\"func\": {
+	  \"p\": false,
+	  \"r\": false,
+	  \"v2\": false,
+	  \"v1\": false,
+	  \"v\": true
+	},
+	\"motors\": [
+	  [
+		\"v\",
+		\"v1\"
+	  ]
+	],
+	\"program\": [
+	  {
+		\"fast\": true,
+		\"minv\": 101,
+		\"maxv\": 10000,
+		\"p\": \"90,346797643,3456990,34596990\",
+		\"l\": \"5,12,20\"
+	  },
+	  {
+		\"fast\": false,
+		\"minv\": 0,
+		\"maxv\": 100,
+		\"p\": \"0355395703530,0507090,0948570\",
+		\"l\": \"5,12,20\"
+	  }
+	],
+	\"tv\": [
+	  
+	],
+	\"notSupport\": [
+	  
+	],
+	\"pinCodeSupport\": [
+	  {
+		\"minv\": 105,
+		\"maxv\": 159
+	  }
+	],
+	\"supportLanPattern\": [
+	  {
+		\"minv\": 104,
+		\"maxv\": 199
+	  }
+	]
+  },
+  {
+	\"symbol\": [
+	  \"t\"
+	],
+	\"type\": \"Calor\",
+	\"showName\": \"Calor\",
+	\"selling\": true,
+	\"func\": {
+	  \"p\": false,
+	  \"r\": false,
+	  \"v2\": false,
+	  \"v1\": false,
+	  \"v\": true
+	},
+	\"motors\": [
+	  [
+		\"v\",
+		\"v1\"
+	  ]
+	],
+	\"program\": [
+	  {
+		\"fast\": true,
+		\"minv\": 1,
+		\"maxv\": 100,
+		\"p\": \"90,346797643,3456990,34596990\",
+		\"l\": \"5,10,15\"
+	  }
+	],
+	\"tv\": [
+	  
+	],
+	\"notSupport\": [
+	  
+	],
+	\"supportLanPattern\": [
+	  {
+		\"minv\": 4,
+		\"maxv\": 29
+	  },
+	  {
+		\"minv\": 32,
+		\"maxv\": 10000
+	  }
+	],
+	\"feedbackModeSupport\": [
+	  {
+		\"minv\": 33,
+		\"maxv\": 59
+	  }
+	]
+  },
+  {
+	\"symbol\": [
+	  \"r\"
+	],
+	\"type\": \"Diamo\",
+	\"showName\": \"Diamo\",
+	\"selling\": true,
+	\"func\": {
+	  \"p\": false,
+	  \"r\": false,
+	  \"v2\": false,
+	  \"v1\": false,
+	  \"v\": true
+	},
+	\"motors\": [
+	  [
+		\"v\",
+		\"v1\"
+	  ]
+	],
+	\"program\": [
+	  {
+		\"fast\": true,
+		\"minv\": 0,
+		\"maxv\": 10000,
+		\"p\": \"90,346797643,3456990,34596990\",
+		\"l\": \"8,14,20\"
+	  }
+	],
+	\"tv\": [
+	  
+	],
+	\"notSupport\": [
+	  
+	],
+	\"pinCodeSupport\": [
+	  
+	],
+	\"supportLanPattern\": [
+	  {
+		\"minv\": 3,
+		\"maxv\": 19
+	  }
+	]
+  },
+  {
+	\"symbol\": [
+	  \"j\"
+	],
+	\"type\": \"Dolce\",
+	\"showName\": \"Dolce\",
+	\"selling\": true,
+	\"func\": {
+	  \"p\": false,
+	  \"r\": false,
+	  \"v2\": true,
+	  \"v1\": true,
+	  \"v\": true
+	},
+	\"motors\": [
+	  [
+		\"v\",
+		\"v1\"
+	  ],
+	  [
+		\"v\",
+		\"v2\"
+	  ]
+	],
+	\"program\": [
+	  {
+		\"fast\": true,
+		\"minv\": 0,
+		\"maxv\": 10000,
+		\"p\": \"90,346797643,3456990,34596990\",
+		\"l\": \"5,10,15\"
+	  }
+	],
+	\"tv\": [
+	  
+	],
+	\"notSupport\": [
+	  
+	],
+	\"supportLanPattern\": [
+	  {
+		\"minv\": 3,
+		\"maxv\": 3
+	  },
+	  {
+		\"minv\": 21,
+		\"maxv\": 10000
+	  }
+	]
+  },
+  {
+	\"symbol\": [
+	  \"w\"
+	],
+	\"type\": \"Domi\",
+	\"showName\": \"Domi\",
+	\"selling\": true,
+	\"func\": {
+	  \"p\": false,
+	  \"r\": false,
+	  \"v2\": false,
+	  \"v1\": false,
+	  \"v\": true
+	},
+	\"motors\": [
+	  [
+		\"v\",
+		\"v1\"
+	  ]
+	],
+	\"program\": [
+	  {
+		\"fast\": true,
+		\"minv\": 44,
+		\"maxv\": 10000,
+		\"p\": \"90,346797643,3456990,34596990\",
+		\"l\": \"1,9,20\"
+	  },
+	  {
+		\"fast\": false,
+		\"minv\": 0,
+		\"maxv\": 43,
+		\"p\": \"90,346797643,3456990,34596990\",
+		\"l\": \"1,9,20\"
+	  }
+	],
+	\"tv\": [
+	  {
+		\"minv\": 100,
+		\"maxv\": 10000,
+		\"v\": \"2\"
+	  }
+	],
+	\"notSupport\": [
+	  
+	],
+	\"pinCodeSupport\": [
+	  {
+		\"minv\": 107,
+		\"maxv\": 149
+	  }
+	],
+	\"supportLEDColor\": [
+	  {
+		\"minv\": 101,
+		\"maxv\": 999
+	  }
+	],
+	\"supportLanPattern\": [
+	  {
+		\"minv\": 106,
+		\"maxv\": 199
+	  }
+	]
+  },
+  {
+	\"symbol\": [
+	  \"ea\"
+	],
+	\"type\": \"Gravity\",
+	\"showName\": \"Gravity\",
+	\"fullName\": \"Gravity\",
+	\"selling\": true,
+	\"func\": {
+	  \"p\": false,
+	  \"r\": false,
+	  \"v2\": false,
+	  \"v1\": false,
+	  \"v\": true,
+	  \"t\": true,
+	  \"s\": false
+	},
+	\"motors\": [
+	  [
+		\"v\",
+		\"v1\"
+	  ],
+	  [
+		\"t\"
+	  ]
+	],
+	\"supportMultiply\": [
+	  {
+		\"order\": \"Multiply\",
+		\"minv\": 4,
+		\"maxv\": 999
+	  }
+	],
+	\"program\": [
+	  {
+		\"fast\": true,
+		\"minv\": 1,
+		\"maxv\": 10000,
+		\"p\": \"90,346797643,3456990,34596990\",
+		\"l\": \"5,10,15\"
+	  }
+	],
+	\"tv\": [
+	  
+	],
+	\"notSupport\": [
+	  
+	],
+	\"supportLanPattern\": [
+	  {
+		\"minv\": 2,
+		\"maxv\": 999
+	  }
+	]
+  },
+  {
+	\"symbol\": [
+	  \"p\"
+	],
+	\"type\": \"Edge\",
+	\"showName\": \"Edge\",
+	\"selling\": true,
+	\"func\": {
+	  \"p\": false,
+	  \"r\": false,
+	  \"v2\": true,
+	  \"v1\": true,
+	  \"v\": true
+	},
+	\"motors\": [
+	  [
+		\"v\",
+		\"v1\"
+	  ],
+	  [
+		\"v\",
+		\"v2\"
+	  ]
+	],
+	\"program\": [
+	  {
+		\"fast\": true,
+		\"minv\": 102,
+		\"maxv\": 10000,
+		\"p\": \"90,346797643,3456990,34596990\",
+		\"l\": \"5,10,15\"
+	  },
+	  {
+		\"fast\": true,
+		\"minv\": 43,
+		\"maxv\": 99,
+		\"p\": \"90,346797643,3456990,34596990\",
+		\"l\": \"5,10,15\"
+	  }
+	],
+	\"tv\": [
+	  {
+		\"minv\": 200,
+		\"maxv\": 10000,
+		\"v\": \"2\"
+	  }
+	],
+	\"notSupport\": [
+	  
+	],
+	\"pinCodeSupport\": [
+	  {
+		\"minv\": 106,
+		\"maxv\": 199
+	  },
+	  {
+		\"minv\": 204,
+		\"maxv\": 239
+	  }
+	],
+	\"supportLanPattern\": [
+	  {
+		\"minv\": 105,
+		\"maxv\": 199
+	  },
+	  {
+		\"minv\": 203,
+		\"maxv\": 239
+	  },
+	  {
+		\"minv\": 242,
+		\"maxv\": 320
+	  }
+	]
+  },
+  {
+	\"symbol\": [
+	  \"ef\"
+	],
+	\"type\": \"Exomoon\",
+	\"showName\": \"Exomoon\",
+	\"selling\": true,
+	\"func\": {
+	  \"p\": false,
+	  \"r\": false,
+	  \"v2\": false,
+	  \"v1\": false,
+	  \"v\": true
+	},
+	\"motors\": [
+	  [
+		\"v\",
+		\"v1\"
+	  ]
+	],
+	\"program\": [
+	  {
+		\"fast\": true,
+		\"minv\": 1,
+		\"maxv\": 10000,
+		\"p\": \"90,346797643,3456990,34596990\",
+		\"l\": \"8,16,20\"
+	  }
+	],
+	\"tv\": [
+	  
+	],
+	\"notSupport\": [
+	  
+	],
+	\"supportLanPattern\": [
+	  {
+		\"minv\": 4,
+		\"maxv\": 49
+	  }
+	]
+  },
+  {
+	\"symbol\": [
+	  \"x\"
+	],
+	\"type\": \"Ferri\",
+	\"showName\": \"Ferri\",
+	\"selling\": true,
+	\"func\": {
+	  \"p\": false,
+	  \"r\": false,
+	  \"v2\": false,
+	  \"v1\": false,
+	  \"v\": true
+	},
+	\"motors\": [
+	  [
+		\"v\",
+		\"v1\"
+	  ]
+	],
+	\"program\": [
+	  {
+		\"fast\": true,
+		\"minv\": 0,
+		\"maxv\": 10000,
+		\"p\": \"90,346797643,3456990,34596990\",
+		\"l\": \"5,10,15\"
+	  }
+	],
+	\"tv\": [
+	  
+	],
+	\"notSupport\": [
+	  
+	],
+	\"pinCodeSupport\": [
+	  {
+		\"minv\": 4,
+		\"maxv\": 29
+	  }
+	],
+	\"supportLanPattern\": [
+	  {
+		\"minv\": 3,
+		\"maxv\": 99
+	  }
+	]
+  },
+  {
+	\"symbol\": [
+	  \"ei\"
+	],
+	\"type\": \"Flexer\",
+	\"showName\": \"Flexer\",
+	\"selling\": true,
+	\"func\": {
+	  \"p\": false,
+	  \"r\": false,
+	  \"v2\": false,
+	  \"v1\": false,
+	  \"v\": true,
+	  \"f\": true
+	},
+	\"motors\": [
+	  [
+		\"v\",
+		\"v1\"
+	  ],
+	  [
+		\"v\",
+		\"v1\"
+	  ],
+	  [
+		\"f\"
+	  ]
+	],
+	\"supportMultiply\": [
+	  {
+		\"order\": \"Mply\",
+		\"minv\": 3,
+		\"maxv\": 10000
+	  }
+	],
+	\"program\": [
+	  {
+		\"fast\": true,
+		\"minv\": 1,
+		\"maxv\": 10000,
+		\"p\": \"90,346797643,3456990,34596990\",
+		\"l\": \"8,16,20\"
+	  }
+	],
+	\"tv\": [
+	  
+	],
+	\"notSupport\": [
+	  
+	],
+	\"pinCodeSupport\": [
+	  {
+		\"minv\": 2,
+		\"maxv\": 29
+	  }
+	],
+	\"supportLanPattern\": [
+	  {
+		\"minv\": 2,
+		\"maxv\": 29
+	  }
+	]
+  },
+  {
+	\"symbol\": [
+	  \"n\"
+	],
+	\"type\": \"Gemini\",
+	\"showName\": \"Gemini\",
+	\"selling\": true,
+	\"func\": {
+	  \"p\": false,
+	  \"r\": false,
+	  \"v2\": true,
+	  \"v1\": true,
+	  \"v\": true
+	},
+	\"motors\": [
+	  [
+		\"v\",
+		\"v1\"
+	  ],
+	  [
+		\"v\",
+		\"v2\"
+	  ]
+	],
+	\"supportMultiply\": [
+	  {
+		\"order\": \"Multiply\",
+		\"minv\": 1,
+		\"maxv\": 999
+	  }
+	],
+	\"program\": [
+	  {
+		\"fast\": true,
+		\"minv\": 1,
+		\"maxv\": 10000,
+		\"p\": \"90,346797643,3456990,34596990\",
+		\"l\": \"5,10,15\"
+	  }
+	],
+	\"tv\": [
+	  
+	],
+	\"notSupport\": [
+	  
+	],
+	\"pinCodeSupport\": [
+	  {
+		\"minv\": 1,
+		\"maxv\": 139
+	  }
+	],
+	\"supportMotherboradLEDColor\": [
+	  {
+		\"minv\": 1,
+		\"maxv\": 999
+	  }
+	],
+	\"supportLanPattern\": [
+	  {
+		\"minv\": 1,
+		\"maxv\": 50
+	  }
+	]
+  },
+  {
+	\"symbol\": [
+	  \"ed\"
+	],
+	\"type\": \"Gush\",
+	\"showName\": \"Gush\",
+	\"selling\": true,
+	\"func\": {
+	  \"p\": false,
+	  \"r\": false,
+	  \"v2\": false,
+	  \"v1\": false,
+	  \"v\": true
+	},
+	\"motors\": [
+	  [
+		\"v\",
+		\"v1\"
+	  ]
+	],
+	\"program\": [
+	  {
+		\"fast\": true,
+		\"minv\": 1,
+		\"maxv\": 100,
+		\"p\": \"90,346797643,3456990,34596990\",
+		\"l\": \"8,14,20\"
+	  }
+	],
+	\"tv\": [
+	  
+	],
+	\"notSupport\": [
+	  
+	],
+	\"supportLanPattern\": [
+	  {
+		\"minv\": 3,
+		\"maxv\": 10000
+	  }
+	]
+  },
+  {
+	\"symbol\": [
+	  \"z\"
+	],
+	\"type\": \"Hush\",
+	\"showName\": \"Hush\",
+	\"selling\": true,
+	\"func\": {
+	  \"p\": false,
+	  \"r\": false,
+	  \"v2\": false,
+	  \"v1\": false,
+	  \"v\": true
+	},
+	\"motors\": [
+	  [
+		\"v\",
+		\"v1\"
+	  ]
+	],
+	\"program\": [
+	  {
+		\"fast\": true,
+		\"minv\": 222,
+		\"maxv\": 10000,
+		\"p\": \"90,346797643,3456990,34596990\",
+		\"l\": \"5,10,15\"
+	  }
+	],
+	\"tv\": [
+	  {
+		\"minv\": 300,
+		\"maxv\": 10000,
+		\"v\": \"2\"
+	  }
+	],
+	\"notSupport\": [
+	  
+	],
+	\"pinCodeSupport\": [
+	  {
+		\"minv\": 206,
+		\"maxv\": 219
+	  },
+	  {
+		\"minv\": 225,
+		\"maxv\": 299
+	  }
+	],
+	\"supportLanPattern\": [
+	  {
+		\"minv\": 206,
+		\"maxv\": 219
+	  },
+	  {
+		\"minv\": 225,
+		\"maxv\": 299
+	  },
+	  {
+		\"minv\": 303,
+		\"maxv\": 329
+	  }
+	]
+  },
+  {
+	\"symbol\": [
+	  \"eb\"
+	],
+	\"type\": \"Hyphy\",
+	\"showName\": \"Hyphy\",
+	\"selling\": true,
+	\"func\": {
+	  \"p\": false,
+	  \"r\": false,
+	  \"v2\": false,
+	  \"v1\": false,
+	  \"v\": true
+	},
+	\"motors\": [
+	  [
+		\"v\",
+		\"v1\"
+	  ]
+	],
+	\"program\": [
+	  {
+		\"fast\": true,
+		\"minv\": 1,
+		\"maxv\": 10000,
+		\"p\": \"90,346797643,3456990,34596990\",
+		\"l\": \"8,16,20\"
+	  }
+	],
+	\"tv\": [
+	  
+	],
+	\"notSupport\": [
+	  
+	],
+	\"supportLanPattern\": [
+	  {
+		\"minv\": 3,
+		\"maxv\": 10000
+	  }
+	]
+  },
+  {
+	\"symbol\": [
+	  \"s\"
+	],
+	\"type\": \"Lush\",
+	\"showName\": \"Lush\",
+	\"selling\": true,
+	\"func\": {
+	  \"p\": false,
+	  \"r\": false,
+	  \"v2\": false,
+	  \"v1\": false,
+	  \"v\": true
+	},
+	\"motors\": [
+	  [
+		\"v\",
+		\"v1\"
+	  ]
+	],
+	\"program\": [
+	  {
+		\"fast\": true,
+		\"minv\": 123,
+		\"maxv\": 10000,
+		\"p\": \"90,346797643,3456990,34596990\",
+		\"l\": \"5,10,15\"
+	  },
+	  {
+		\"fast\": true,
+		\"minv\": 103,
+		\"maxv\": 119,
+		\"p\": \"90,346797643,3456990,34596990\",
+		\"l\": \"5,10,15\"
+	  },
+	  {
+		\"fast\": true,
+		\"minv\": 44,
+		\"maxv\": 99,
+		\"p\": \"90,346797643,3456990,34596990\",
+		\"l\": \"5,10,15\"
+	  }
+	],
+	\"tv\": [
+	  {
+		\"minv\": 140,
+		\"maxv\": 499,
+		\"v\": \"3\"
+	  },
+	  {
+		\"minv\": 500,
+		\"maxv\": 529,
+		\"v\": \"2\"
+	  },
+	  {
+		\"minv\": 530,
+		\"maxv\": 10000,
+		\"v\": \"3\"
+	  },
+	  {
+		\"minv\": 100,
+		\"maxv\": 139,
+		\"v\": \"2\"
+	  }
+	],
+	\"notSupport\": [
+	  
+	],
+	\"pinCodeSupport\": [
+	  {
+		\"minv\": 129,
+		\"maxv\": 139
+	  },
+	  {
+		\"minv\": 144,
+		\"maxv\": 199
+	  }
+	],
+	\"supportLanPattern\": [
+	  {
+		\"minv\": 46,
+		\"maxv\": 50
+	  },
+	  {
+		\"minv\": 52,
+		\"maxv\": 99
+	  },
+	  {
+		\"minv\": 127,
+		\"maxv\": 139
+	  },
+	  {
+		\"minv\": 142,
+		\"maxv\": 209
+	  },
+	  {
+		\"minv\": 212,
+		\"maxv\": 259
+	  },
+	  {
+		\"minv\": 350,
+		\"maxv\": 399
+	  },
+	  {
+		\"minv\": 500,
+		\"maxv\": 529
+	  }
+	],
+	\"feedbackModeSupport\": [
+	  {
+		\"minv\": 144,
+		\"maxv\": 209
+	  }
+	]
+  },
+  {
+	\"symbol\": [
+	  \"toyb\",
+	  \"b\"
+	],
+	\"type\": \"Max\",
+	\"showName\": \"Max\",
+	\"selling\": true,
+	\"func\": {
+	  \"p\": true,
+	  \"r\": false,
+	  \"v2\": false,
+	  \"v1\": false,
+	  \"v\": true
+	},
+	\"motors\": [
+	  [
+		\"v\",
+		\"v1\"
+	  ],
+	  [
+		\"p\"
+	  ]
+	],
+	\"program\": [
+	  
+	],
+	\"tv\": [
+	  {
+		\"minv\": 200,
+		\"maxv\": 10000,
+		\"v\": \"2\"
+	  }
+	],
+	\"notSupport\": [
+	  
+	],
+	\"pinCodeSupport\": [
+	  {
+		\"minv\": 107,
+		\"maxv\": 129
+	  },
+	  {
+		\"minv\": 133,
+		\"maxv\": 199
+	  },
+	  {
+		\"minv\": 207,
+		\"maxv\": 209
+	  },
+	  {
+		\"minv\": 217,
+		\"maxv\": 229
+	  }
+	],
+	\"supportLanPattern\": [
+	  {
+		\"minv\": 106,
+		\"maxv\": 129
+	  },
+	  {
+		\"minv\": 132,
+		\"maxv\": 199
+	  },
+	  {
+		\"minv\": 206,
+		\"maxv\": 209
+	  },
+	  {
+		\"minv\": 215,
+		\"maxv\": 299
+	  },
+	  {
+		\"minv\": 330,
+		\"maxv\": 369
+	  }
+	],
+	\"feedbackModeSupport\": [
+	  {
+		\"minv\": 218,
+		\"maxv\": 299
+	  },
+	  {
+		\"minv\": 330,
+		\"maxv\": 369
+	  }
+	]
+  },
+  {
+	\"symbol\": [
+	  \"v\"
+	],
+	\"type\": \"Mission\",
+	\"showName\": \"Mission\",
+	\"selling\": true,
+	\"func\": {
+	  \"p\": false,
+	  \"r\": false,
+	  \"v2\": false,
+	  \"v1\": false,
+	  \"v\": true
+	},
+	\"motors\": [
+	  [
+		\"v\",
+		\"v1\"
+	  ]
+	],
+	\"program\": [
+	  {
+		\"fast\": true,
+		\"minv\": 0,
+		\"maxv\": 10000,
+		\"p\": \"90,346797643,3456990,34596990\",
+		\"l\": \"5,10,15\"
+	  }
+	],
+	\"tv\": [
+	  
+	],
+	\"notSupport\": [
+	  
+	]
+  },
+  {
+	\"symbol\": [
+	  \"toyc\",
+	  \"toya\",
+	  \"c\",
+	  \"a\"
+	],
+	\"type\": \"Nora\",
+	\"showName\": \"Nora\",
+	\"selling\": true,
+	\"func\": {
+	  \"p\": false,
+	  \"r\": true,
+	  \"v2\": false,
+	  \"v1\": false,
+	  \"v\": true
+	},
+	\"motors\": [
+	  [
+		\"v\",
+		\"v1\"
+	  ],
+	  [
+		\"r\"
+	  ]
+	],
+	\"program\": [
+	  
+	],
+	\"tv\": [
+	  
+	],
+	\"notSupport\": [
+	  
+	],
+	\"pinCodeSupport\": [
+	  {
+		\"minv\": 141,
+		\"maxv\": 159
+	  },
+	  {
+		\"minv\": 240,
+		\"maxv\": 279
+	  }
+	],
+	\"supportLanPattern\": [
+	  {
+		\"minv\": 139,
+		\"maxv\": 199
+	  }
+	],
+	\"feedbackModeSupport\": [
+	  {
+		\"minv\": 142,
+		\"maxv\": 159
+	  },
+	  {
+		\"minv\": 160,
+		\"maxv\": 199
+	  },
+	  {
+		\"minv\": 241,
+		\"maxv\": 279
+	  }
+	]
+  },
+  {
+	\"symbol\": [
+	  \"o\"
+	],
+	\"type\": \"Osci\",
+	\"showName\": \"Osci\",
+	\"selling\": true,
+	\"func\": {
+	  \"p\": false,
+	  \"r\": false,
+	  \"v2\": false,
+	  \"v1\": false,
+	  \"v\": true
+	},
+	\"motors\": [
+	  [
+		\"v\",
+		\"v1\"
+	  ]
+	],
+	\"program\": [
+	  {
+		\"fast\": true,
+		\"minv\": 55,
+		\"maxv\": 10000,
+		\"p\": \"90,346797643,3456990,34596990\",
+		\"l\": \"5,10,15\"
+	  },
+	  {
+		\"fast\": false,
+		\"minv\": 0,
+		\"maxv\": 54,
+		\"p\": \"90,346797643,3456990,34596990\",
+		\"l\": \"5,10,15\"
+	  }
+	],
+	\"tv\": [
+	  {
+		\"minv\": 200,
+		\"maxv\": 10000,
+		\"v\": \"2\"
+	  }
+	],
+	\"notSupport\": [
+	  
+	],
+	\"pinCodeSupport\": [
+	  {
+		\"minv\": 209,
+		\"maxv\": 229
+	  }
+	],
+	\"supportLanPattern\": [
+	  {
+		\"minv\": 208,
+		\"maxv\": 299
+	  }
+	]
+  },
+  {
+	\"symbol\": [
+	  \"qa\"
+	],
+	\"type\": \"QA01\",
+	\"showName\": \"QA01\",
+	\"func\": {
+	  \"p\": false,
+	  \"r\": false,
+	  \"v2\": true,
+	  \"v1\": true,
+	  \"v\": true
+	},
+	\"motors\": [
+	  [
+		\"v\",
+		\"v1\"
+	  ],
+	  [
+		\"v\",
+		\"v2\"
+	  ]
+	],
+	\"program\": [
+	  {
+		\"fast\": false,
+		\"minv\": 1,
+		\"maxv\": 100,
+		\"p\": \"90,346797643,3456990,34596990\",
+		\"l\": \"5,10,15\"
+	  }
+	],
+	\"tv\": [
+	  
+	],
+	\"notSupport\": [
+	  
+	]
+  },
+  {
+	\"symbol\": [
+	  \"sd\"
+	],
+	\"type\": \"Vulse\",
+	\"showName\": \"Vulse\",
+	\"fullName\": \"Vulse\",
+	\"selling\": true,
+	\"func\": {
+	  \"p\": false,
+	  \"r\": false,
+	  \"v2\": false,
+	  \"v1\": false,
+	  \"v\": true
+	},
+	\"motors\": [
+	  [
+		\"v\",
+		\"v1\"
+	  ]
+	],
+	\"program\": [
+	  {
+		\"fast\": true,
+		\"minv\": 0,
+		\"maxv\": 10,
+		\"p\": \"90,346797643,3456990,34596990\",
+		\"l\": \"15,17,20\"
+	  }
+	],
+	\"tv\": [
+	  
+	],
+	\"supportLanPattern\": [
+	  {
+		\"minv\": 1,
+		\"maxv\": 30
+	  }
+	],
+	\"feedbackModeSupport\": [
+	  {
+		\"minv\": 1,
+		\"maxv\": 30
+	  }
+	],
+	\"supportMultiply\": [
+	  
+	],
+	\"notSupport\": [
+	  
+	]
+  },
+  {
+	\"symbol\": [
+	  \"q\"
+	],
+	\"type\": \"Tenera\",
+	\"showName\": \"Tenera\",
+	\"selling\": true,
+	\"func\": {
+	  \"p\": false,
+	  \"r\": false,
+	  \"v2\": false,
+	  \"v1\": false,
+	  \"v\": true,
+	  \"s\": true
+	},
+	\"motors\": [
+	  [
+		\"v\",
+		\"v1\",
+		\"s\"
+	  ]
+	],
+	\"program\": [
+	  {
+		\"fast\": true,
+		\"minv\": 2,
+		\"maxv\": 100,
+		\"p\": \"90,346797643,3456990,34596990\",
+		\"l\": \"5,10,15\"
+	  }
+	],
+	\"tv\": [
+	  
+	],
+	\"notSupport\": [
+	  
+	],
+	\"supportLanPattern\": [
+	  {
+		\"minv\": 11,
+		\"maxv\": 49
+	  }
+	]
+  },
+  {
+	\"symbol\": [
+	  \"f\"
+	],
+	\"type\": \"XMachine\",
+	\"showName\": \"XMachine\",
+	\"fullName\": \"Lovense Sex Machine\",
+	\"selling\": true,
+	\"func\": {
+	  \"p\": false,
+	  \"r\": false,
+	  \"v2\": false,
+	  \"v1\": false,
+	  \"v\": true,
+	  \"t\": true
+	},
+	\"motors\": [
+	  [
+		\"v\",
+		\"v1\",
+		\"t\"
+	  ]
+	],
+	\"program\": [
+	  
+	],
+	\"tv\": [
+	  
+	],
+	\"notSupport\": [
+	  
+	]
+  },
+  {
+	\"symbol\": [
+	  \"h\"
+	],
+	\"type\": \"Solace\",
+	\"showName\": \"Solace\",
+	\"fullName\": \"Solace\",
+	\"selling\": true,
+	\"func\": {
+	  \"p\": false,
+	  \"r\": false,
+	  \"v2\": false,
+	  \"v1\": false,
+	  \"v\": false,
+	  \"t\": true,
+	  \"d\": true
+	},
+	\"supportMultiply\": [
+	  {
+		\"order\": \"Mply\",
+		\"minv\": 1,
+		\"maxv\": 999
+	  }
+	],
+	\"motors\": [
+	  [
+		\"v\",
+		\"v1\",
+		\"t\"
+	  ],
+	  [
+		\"v2\",
+		\"d\"
+	  ]
+	],
+	\"program\": [
+	  
+	],
+	\"tv\": [
+	  
+	],
+	\"notSupport\": [
+	  
+	],
+	\"feedbackModeSupport\": [
+	  {
+		\"minv\": 3,
+		\"maxv\": 29
+	  },
+	  {
+		\"minv\": 30,
+		\"maxv\": 59
+	  }
+	]
+  },
+  {
+	\"symbol\": [
+	  \"el\"
+	],
+	\"type\": \"Ridge\",
+	\"showName\": \"Ridge\",
+	\"fullName\": \"Ridge\",
+	\"selling\": true,
+	\"func\": {
+	  \"p\": false,
+	  \"r\": true,
+	  \"v2\": false,
+	  \"v1\": false,
+	  \"v\": true
+	},
+	\"supportMultiply\": [
+	  {
+		\"order\": \"Mply\",
+		\"minv\": 1,
+		\"maxv\": 999
+	  }
+	],
+	\"motors\": [
+	  [
+		\"v\",
+		\"v1\"
+	  ],
+	  [
+		\"r\"
+	  ]
+	],
+	\"program\": [
+	  
+	],
+	\"tv\": [
+	  
+	],
+	\"notSupport\": [
+	  
+	]
+  },
+  {
+	\"symbol\": [
+	  \"u\"
+	],
+	\"type\": \"Lapis\",
+	\"showName\": \"Lapis\",
+	\"fullName\": \"Lapis\",
+	\"selling\": true,
+	\"func\": {
+	  \"p\": false,
+	  \"r\": false,
+	  \"v2\": true,
+	  \"v1\": true,
+	  \"v3\": true,
+	  \"v\": true
+	},
+	\"supportMultiply\": [
+	  {
+		\"order\": \"Mply\",
+		\"minv\": 30,
+		\"maxv\": 999
+	  }
+	],
+	\"motors\": [
+	  [
+		\"v\",
+		\"v1\"
+	  ],
+	  [
+		\"v\",
+		\"v2\"
+	  ],
+	  [
+		\"v\",
+		\"v3\"
+	  ]
+	],
+	\"program\": [
+	  {
+		\"fast\": true,
+		\"minv\": 30,
+		\"maxv\": 30,
+		\"p\": \"90,346797643,3456990,34596990\",
+		\"l\": \"8,14,20\"
+	  }
+	],
+	\"tv\": [
+	  
+	],
+	\"notSupport\": [
+	  
+	],
+	\"supportLanPattern\": [
+	  {
+		\"minv\": 30,
+		\"maxv\": 999
+	  }
+	]
+  }
+]"
+}

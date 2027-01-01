@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "already_installed": false,
+ "version": "m2probe-v0.2.1 plugin-0.2.1",
+ "game": "C:\\Users\\anton\\Downloads\\PURE ONYX_0.150.0",
+ "dest": "C:\\Users\\anton\\Downloads\\PURE ONYX_0.150.0\\BepInEx\\plugins\\OnyxPassthrough\\OnyxPassthrough.dll",
+ "old_sha256": "ea2e8c3005fdbeb999e8e304be35b847f89b0591d8c03eee36c1698b03a9da09",
+ "new_sha256": "c053a21690951d2ddae58696e28dc174d708956c6209af5588101056bb608346",
+ "new_bytes": 37376,
+ "parked_old_dll": "C:\\Users\\anton\\Downloads\\PURE ONYX_0.150.0\\BepInEx\\onyx-parked\\OnyxPassthrough-ea2e8c30-20261231-003203.dll.bak",
+ "next": "start Pure Onyx, check BepInEx/LogOutput.log for 'onyx-passthrough alive v0.2.1', then run udp_probe.py"
+}
