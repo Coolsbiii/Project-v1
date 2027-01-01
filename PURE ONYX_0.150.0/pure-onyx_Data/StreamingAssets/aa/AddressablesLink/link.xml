@@ -1,0 +1,695 @@
+<linker>
+  <assembly fullname="Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="CloneImageComp" preserve="all" />
+  </assembly>
+  <assembly fullname="Assembly-CSharp-firstpass, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="AnimationHandler" preserve="all" />
+    <type fullname="BattleAftermathVFX.SelfDestruct" preserve="all" />
+    <type fullname="BestOutline" preserve="all" />
+    <type fullname="BetterOutline" preserve="all" />
+    <type fullname="CustomShadowResolution" preserve="all" />
+    <type fullname="destroyMe" preserve="all" />
+    <type fullname="LiteTrailControllerByParticles" preserve="all" />
+    <type fullname="LiteTrailControllerByRenderer" preserve="all" />
+    <type fullname="particleColorChangerMaster" preserve="all" />
+    <type fullname="postVHSPro" preserve="all" />
+    <type fullname="Shield" preserve="all" />
+    <type fullname="ToJShadow" preserve="all" />
+    <type fullname="VLB.VolumetricDustParticles" preserve="all" />
+    <type fullname="VLB.VolumetricLightBeam" preserve="all" />
+    <type fullname="particleColorChangerMaster/colorChange" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="AstarPathfindingProject, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="Pathfinding.Seeker" preserve="all" />
+    <type fullname="Pathfinding.SimpleSmoothModifier" preserve="all" />
+    <type fullname="Pathfinding.GraphMask" preserve="nothing" serialized="true" />
+    <type fullname="Pathfinding.StartEndModifier" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Coffee.SoftMaskForUGUI, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="Coffee.UISoftMask.SoftMask" preserve="all" />
+    <type fullname="Coffee.UISoftMask.SoftMaskable" preserve="all" />
+  </assembly>
+  <assembly fullname="DynamicBones, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="DynamicBone" preserve="all" />
+  </assembly>
+  <assembly fullname="Eromancer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="AnimeMissile" preserve="all" />
+    <type fullname="AnimeMissileLauncher" preserve="all" />
+    <type fullname="BallTurret" preserve="all" />
+    <type fullname="BinaryAssetSwitch" preserve="all" />
+    <type fullname="BlinkingAnimator" preserve="all" />
+    <type fullname="brumfx.SplashSystem" preserve="all" />
+    <type fullname="DebugFrameCounter" preserve="all" />
+    <type fullname="DestructibleObjectEnemySpawner" preserve="all" />
+    <type fullname="Eromancer.ActivateShopTrigger" preserve="all" />
+    <type fullname="Eromancer.ActorGFX" preserve="all" />
+    <type fullname="Eromancer.ActorPhysics" preserve="all" />
+    <type fullname="Eromancer.AdultOptionsCategoryWindow" preserve="all" />
+    <type fullname="Eromancer.AI.ActorStateMachine" preserve="all" />
+    <type fullname="Eromancer.AI.ActorStateViewer" preserve="all" />
+    <type fullname="Eromancer.AI.FloatingStaggerIndicator" preserve="all" />
+    <type fullname="Eromancer.AI.VelocityViewer" preserve="all" />
+    <type fullname="Eromancer.Animation.ActorAnimationEventListener" preserve="all" />
+    <type fullname="Eromancer.Animation.ActorAnimator3D" preserve="all" />
+    <type fullname="Eromancer.Animation.AnimationEventListener" preserve="all" />
+    <type fullname="Eromancer.Animation.AnimationStateViewer" preserve="all" />
+    <type fullname="Eromancer.Animation.Animator3D" preserve="all" />
+    <type fullname="Eromancer.Animation.PropAnimator3D" preserve="all" />
+    <type fullname="Eromancer.AnimationGallerySceneControlsWindow" preserve="all" />
+    <type fullname="Eromancer.AudioManager" preserve="all" />
+    <type fullname="Eromancer.AuraOfObjectDestruction" preserve="all" />
+    <type fullname="Eromancer.BackgroundSexMapEvent" preserve="all" />
+    <type fullname="Eromancer.BattleMusicTest" preserve="all" />
+    <type fullname="Eromancer.BindingsWindow" preserve="all" />
+    <type fullname="Eromancer.BlankSlateEnemy" preserve="all" />
+    <type fullname="Eromancer.CameraAspectRatio" preserve="all" />
+    <type fullname="Eromancer.ChestMapEvent" preserve="all" />
+    <type fullname="Eromancer.ChestMapEventAnimationEventListener" preserve="all" />
+    <type fullname="Eromancer.ColorOverlaySystem" preserve="all" />
+    <type fullname="Eromancer.Combat.Bullet" preserve="all" />
+    <type fullname="Eromancer.Combat.Grenade" preserve="all" />
+    <type fullname="Eromancer.Combat.Inflictor" preserve="all" />
+    <type fullname="Eromancer.Combat.InflictorAnimationEventListener" preserve="all" />
+    <type fullname="Eromancer.Combat.Projectile" preserve="all" />
+    <type fullname="Eromancer.Combat.VisualDamage" preserve="all" />
+    <type fullname="Eromancer.Combat.VisualDamageSpritesheet" preserve="all" />
+    <type fullname="Eromancer.CombatSystem" preserve="all" />
+    <type fullname="Eromancer.ConditionAggregator" preserve="all" />
+    <type fullname="Eromancer.Console.ConsoleUI" preserve="all" />
+    <type fullname="Eromancer.ControlOptionsCategoryWindow" preserve="all" />
+    <type fullname="Eromancer.DamageNumberInstance" preserve="all" />
+    <type fullname="Eromancer.DamageNumbersManager" preserve="all" />
+    <type fullname="Eromancer.DestructibleObject" preserve="all" />
+    <type fullname="Eromancer.DisableInRelease" preserve="all" />
+    <type fullname="Eromancer.DynamicBoneManager" preserve="all" />
+    <type fullname="Eromancer.EnableCrossfadeDelayed" preserve="all" />
+    <type fullname="Eromancer.EnemyCountCondition" preserve="all" />
+    <type fullname="Eromancer.EnemyMapEvent" preserve="all" />
+    <type fullname="Eromancer.EnemyMapEventWavesConfig" preserve="all" />
+    <type fullname="Eromancer.Flickerer" preserve="all" />
+    <type fullname="Eromancer.ForegroundSexScene" preserve="all" />
+    <type fullname="Eromancer.FXObject" preserve="all" />
+    <type fullname="Eromancer.GameDB.ColliderSetVisualizer" preserve="all" />
+    <type fullname="Eromancer.GameDB.ColliderSetVisualizerSpawner" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBAbilities" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBAbilityData" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBActors" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBAddStatModifierEffect" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBAddStatMultiplierEffect" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBAggressionProfile" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBAggressionProfileContainer" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBAIProfile" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBAIProfiles" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBAnimationSet" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBAnimationSets" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBAnimationSetSlotProvider" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBAnimationSlot" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBAnimationSlots" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBApplyBuffEffect" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBAttackData" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBAttacks" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBAudios" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBBaseEquipmentStatEffect" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBBuffItem" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBBuffItems" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBBukkakeLevelChangeEffect" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBChangePoolStatValueEffect" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBChangeResourceEffect" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBColliderSet" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBColliderSets" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBComboTree" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBComboTrees" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBConfig" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBDestructibleObjectData" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBDestructibleObjects" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBEnemy" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBEquipmentEffect" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBEquipmentEffects" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBEquipmentItem" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBEquipmentItems" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBExtraCurrencyDropsEffect" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBGroup" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBInputIconDevice" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBInputIcons" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBLevelData" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBLevelDatas" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBLootTable" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBLootTables" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBMission" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBMissionModifiers" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBMissions" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBMultiVariantActor" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBMusic" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBNormalItem" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBNormalItems" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBPlayer" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBPlayerMapEffect" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBPoolStat" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBProps" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBRegenStat" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBRepairItemsEffect" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBResourceItem" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBResourceItems" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBSetMissionFlagEffect" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBSexScene" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBSexSceneProp" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBSexScenes" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBSexToyAnimation" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBSexToyAnimations" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBSexToyCommand" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBSexToyCommands" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBShop" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBShops" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBSound" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBSpawnFollowerDroneEffect" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBSpawnPrefabNearUserEffect" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBStage" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBStages" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBStat" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBStats" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBSurveillanceDisk" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBSurveillanceDisks" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBSystemString" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBSystemStrings" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBTasks" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBTemporaryInvulnerabilityEffect" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBUnlockActorStateEffect" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBUnlockAirAttackEffect" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBUnlockAirDodgeEffect" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBUnlockAttackOverrideEffect" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBUnlockBuffEffect" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBUnlockChargeTierEffect" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBUnlockComboAttackEffect" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBUnlockDiagonalRollEffect" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBUnlockDodgeDamageEffect" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBUnlockDodgeDiagonalEffect" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBUnlockDodgeVerticalEffect" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBUnlockDoubleJumpEffect" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBUnlockItemDropEffect" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBUnlockLaunchAttackEffect" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBUnlockNode" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBUnlockNodes" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBUnlockRollEffect" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBUnlockTree" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBUnlockTrees" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBVisualEquipmentActor" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBVisualEquipmentItem" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBVisualEquipments" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBVisualEquipmentSlot" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBVoice" preserve="all" />
+    <type fullname="Eromancer.GameDB.DBWeaponItems" preserve="all" />
+    <type fullname="Eromancer.GameDBManager" preserve="all" />
+    <type fullname="Eromancer.GameObjectAdultContentSettingsMonitor" preserve="all" />
+    <type fullname="Eromancer.GameOverHandler" preserve="all" />
+    <type fullname="Eromancer.GameQuitHandler" preserve="all" />
+    <type fullname="Eromancer.Input.ActionAPL" preserve="all" />
+    <type fullname="Eromancer.Input.BindingActionEntry" preserve="all" />
+    <type fullname="Eromancer.Input.InputAPL" preserve="all" />
+    <type fullname="Eromancer.InputIndicator" preserve="all" />
+    <type fullname="Eromancer.Interaction.Cursor2D" preserve="all" />
+    <type fullname="Eromancer.Interaction.Cursor3D" preserve="all" />
+    <type fullname="Eromancer.Interaction.InteractableColliderHandler" preserve="all" />
+    <type fullname="Eromancer.Interaction.Interactor" preserve="all" />
+    <type fullname="Eromancer.Interaction.InteractorColliderHandler" preserve="all" />
+    <type fullname="Eromancer.InventoryWindow" preserve="all" />
+    <type fullname="Eromancer.ItemCardEntry" preserve="all" />
+    <type fullname="Eromancer.ItemCardWindow" preserve="all" />
+    <type fullname="Eromancer.JitterDetector" preserve="all" />
+    <type fullname="Eromancer.LeadingZeroText" preserve="all" />
+    <type fullname="Eromancer.LeadingZeroTMPText" preserve="all" />
+    <type fullname="Eromancer.LoadScreenManager" preserve="all" />
+    <type fullname="Eromancer.LocatorGizmo" preserve="all" />
+    <type fullname="Eromancer.LookController" preserve="all" />
+    <type fullname="Eromancer.LooterShopMapEvent" preserve="all" />
+    <type fullname="Eromancer.LootWindowDiskTesting" preserve="all" />
+    <type fullname="Eromancer.LovenseIPAddressInputWindow" preserve="all" />
+    <type fullname="Eromancer.LovensePortInputWindow" preserve="all" />
+    <type fullname="Eromancer.MainMenuSceneHandler" preserve="all" />
+    <type fullname="Eromancer.MapData" preserve="all" />
+    <type fullname="Eromancer.MapFlagsCondition" preserve="all" />
+    <type fullname="Eromancer.MapObjectFactory" preserve="all" />
+    <type fullname="Eromancer.MapTransferSpawnPoint" preserve="all" />
+    <type fullname="Eromancer.MenuWindow" preserve="all" />
+    <type fullname="Eromancer.MissionFlagsCondition" preserve="all" />
+    <type fullname="Eromancer.MissionSceneHandler" preserve="all" />
+    <type fullname="Eromancer.MrBlackMapEvent" preserve="all" />
+    <type fullname="Eromancer.NarrationData" preserve="all" />
+    <type fullname="Eromancer.NarrationObserver_Collision" preserve="all" />
+    <type fullname="Eromancer.NarrationObserver_Enemy" preserve="all" />
+    <type fullname="Eromancer.NarrationObserver_LevelStart" preserve="all" />
+    <type fullname="Eromancer.NarratorSystemManager" preserve="all" />
+    <type fullname="Eromancer.Navigation.NavigationAgent" preserve="all" />
+    <type fullname="Eromancer.Navigation.NavigationBlocker" preserve="all" />
+    <type fullname="Eromancer.OptionsCategoryWindow" preserve="all" />
+    <type fullname="Eromancer.OptionsSceneHandler" preserve="all" />
+    <type fullname="Eromancer.OverworldSceneHandler" preserve="all" />
+    <type fullname="Eromancer.ParallaxController" preserve="all" />
+    <type fullname="Eromancer.ParticleFXPlayer" preserve="all" />
+    <type fullname="Eromancer.PauseMenuInputLegend" preserve="all" />
+    <type fullname="Eromancer.PauseMenuSceneHandler" preserve="all" />
+    <type fullname="Eromancer.Pickup" preserve="all" />
+    <type fullname="Eromancer.Player" preserve="all" />
+    <type fullname="Eromancer.PlayTimeIndicatorUpdater" preserve="all" />
+    <type fullname="Eromancer.PropGFX" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.AnimationGalleryClothesMenuItem" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.AnimationGalleryClothesWindow" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.AnimationGallerySceneHandler" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.AnimationGalleryWindow" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.BallDrone" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.BaseMenuItem" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.BindingMenuItem" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.BuildNumberDisplay" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.BunnyBat" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.BunnyBlade" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.Charger" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.DKDoll" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.EndMissionWindow" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.FemCop" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.GameEndWindow" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.GhoulShambler" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.HelicopterGunDrone" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.ItemContainerWindow" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.ItemMenuItem" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.LevelLoadingBar" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.MainMenuWindow" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.MissionLocatorLabel" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.NewGameMenuItem" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.OptionMenuItem" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.OptionsSpawnFilterRoot" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.OverworldStageSelectionWindow" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.PaneMenuItem" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.PauseMenuItemRootLocator" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.PoliceBoss" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.PoliceGuy" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.PreyBoyFat" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.RankPipRow" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.RankPipSegment" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.SpiderHatchling" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.SpiderThin" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.SplicerBiker" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.SplicerBrute" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.SplicerChain" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.SplicerLooter" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.SplicerRunt" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.SplicerThug" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.StageMenuItem" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.StageShop" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.StatusScreenPoolIndicatorHandler" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.StreetLordWraxe" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.SyndicateGirl" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.TMPTripleOutlineLayer" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.TreeWheelSelector" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.UIBlink" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.UIImageBlink" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.UnlockNodeMenuItem" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.UnlockTreeWindow" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.Vioreaper" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.WormLarge" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.WormSmall" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.WormSwarm" preserve="all" />
+    <type fullname="Eromancer.Rendering.CameraOrient" preserve="all" />
+    <type fullname="Eromancer.Rendering.CameraTrackingTarget" preserve="all" />
+    <type fullname="Eromancer.Rendering.FollowCam" preserve="all" />
+    <type fullname="Eromancer.Rendering.PhysicsVisualizer" preserve="all" />
+    <type fullname="Eromancer.SexSceneEventVisibilityLight" preserve="all" />
+    <type fullname="Eromancer.SexSceneEventVisibilityParticleSystem" preserve="all" />
+    <type fullname="Eromancer.SexSceneEventVisibilityProjector" preserve="all" />
+    <type fullname="Eromancer.SexSceneEventVisibilityRenderer" preserve="all" />
+    <type fullname="Eromancer.SexSceneProp" preserve="all" />
+    <type fullname="Eromancer.SexToys.LovenseOptionsMixin" preserve="all" />
+    <type fullname="Eromancer.SFXPlayer" preserve="all" />
+    <type fullname="Eromancer.Shaker" preserve="all" />
+    <type fullname="Eromancer.StageSceneHandler" preserve="all" />
+    <type fullname="Eromancer.StatusWindow" preserve="all" />
+    <type fullname="Eromancer.StruggleUI" preserve="all" />
+    <type fullname="Eromancer.SystemStringText" preserve="all" />
+    <type fullname="Eromancer.SystemStringTextInputExtension" preserve="all" />
+    <type fullname="Eromancer.SystemStringTextWithEnglish" preserve="all" />
+    <type fullname="Eromancer.SystemStringTMPText" preserve="all" />
+    <type fullname="Eromancer.TiledImageScroll" preserve="all" />
+    <type fullname="Eromancer.ToyOptionsCategoryWindow" preserve="all" />
+    <type fullname="Eromancer.TransferPointMapEvent" preserve="all" />
+    <type fullname="Eromancer.UI.DummyLightSettingsListener" preserve="all" />
+    <type fullname="Eromancer.UI.EnemyOffscreenIndicator" preserve="all" />
+    <type fullname="Eromancer.UI.EnemyOffscreenIndicators" preserve="all" />
+    <type fullname="Eromancer.UI.EnvironmentLightingListener" preserve="all" />
+    <type fullname="Eromancer.UI.GalleryUnlockedPopup" preserve="all" />
+    <type fullname="Eromancer.UI.GroundShadowListener" preserve="all" />
+    <type fullname="Eromancer.UI.InventoryFullPopup" preserve="all" />
+    <type fullname="Eromancer.UI.LootWindow" preserve="all" />
+    <type fullname="Eromancer.UI.LovenseConnectedDeviceListener" preserve="all" />
+    <type fullname="Eromancer.UI.LovenseUIConnectionStatusListener" preserve="all" />
+    <type fullname="Eromancer.UI.MissionFailedPopup" preserve="all" />
+    <type fullname="Eromancer.UI.Popup" preserve="all" />
+    <type fullname="Eromancer.UI.PulseEffect" preserve="all" />
+    <type fullname="Eromancer.UI.SaveResultPopup" preserve="all" />
+    <type fullname="Eromancer.UI.SelfShadowListener" preserve="all" />
+    <type fullname="Eromancer.UI.StageUIVisibilityGuard" preserve="all" />
+    <type fullname="Eromancer.UI.UICanvas" preserve="all" />
+    <type fullname="Eromancer.UI.UICanvasElement" preserve="all" />
+    <type fullname="Eromancer.UI.UIFader" preserve="all" />
+    <type fullname="Eromancer.UI.UIFlasher" preserve="all" />
+    <type fullname="Eromancer.UI.UIManager" preserve="all" />
+    <type fullname="Eromancer.UI.UIOwner" preserve="all" />
+    <type fullname="Eromancer.UI.WarningPopup" preserve="all" />
+    <type fullname="Eromancer.UI.WaveCounter" preserve="all" />
+    <type fullname="Eromancer.UiBuffDisplay" preserve="all" />
+    <type fullname="Eromancer.Unity.ColliderEventBroadcaster" preserve="all" />
+    <type fullname="Eromancer.Unity.OnTriggerEnterBroadcaster" preserve="all" />
+    <type fullname="Eromancer.Unity.ReferenceRelay" preserve="all" />
+    <type fullname="Eromancer.UppercaseText" preserve="all" />
+    <type fullname="Eromancer.VsyncIndicator" preserve="all" />
+    <type fullname="Eromancer.WaveBlocker" preserve="all" />
+    <type fullname="Eromancer.WaveNumberCondition" preserve="all" />
+    <type fullname="Eromancer.WorldTimeIndicatorUpdater" preserve="all" />
+    <type fullname="Eromancer.WormRain" preserve="all" />
+    <type fullname="FakeGIManager" preserve="all" />
+    <type fullname="FollowerDrone" preserve="all" />
+    <type fullname="FPSCounter" preserve="all" />
+    <type fullname="GameVersion" preserve="all" />
+    <type fullname="LevelUpEffects" preserve="all" />
+    <type fullname="MaterialChangerData" preserve="all" />
+    <type fullname="MeshBoundsTweakerAll" preserve="all" />
+    <type fullname="NewMainMenuExtension" preserve="all" />
+    <type fullname="PlayablesController" preserve="all" />
+    <type fullname="QuickSlotManager" preserve="all" />
+    <type fullname="QuickSlotReferenceStorage" preserve="all" />
+    <type fullname="RotateOnStart" preserve="all" />
+    <type fullname="ShadowPlaneShaderSetter" preserve="all" />
+    <type fullname="SimpleAnimatorEventForward" preserve="all" />
+    <type fullname="SkewMeshEffect" preserve="all" />
+    <type fullname="StandaloneMaterialMapdataChanger" preserve="all" />
+    <type fullname="Eromancer.DBObjectID" preserve="nothing" serialized="true" />
+    <type fullname="Eromancer.LocalizationString" preserve="nothing" serialized="true" />
+    <type fullname="Eromancer.Geometry.Forms.Box" preserve="nothing" serialized="true" />
+    <type fullname="Eromancer.SexToys.ToyCommandData" preserve="nothing" serialized="true" />
+    <type fullname="Eromancer.SexToys.ToyAnimationData" preserve="nothing" serialized="true" />
+    <type fullname="Eromancer.GameDB.DBLootTable/Entry" preserve="nothing" serialized="true" />
+    <type fullname="Eromancer.GameDB.ExperienceProgressionCurve" preserve="nothing" serialized="true" />
+    <type fullname="Eromancer.GameDB.LevelStatConstant" preserve="nothing" serialized="true" />
+    <type fullname="Eromancer.GameDB.StatProgressionCurve" preserve="nothing" serialized="true" />
+    <type fullname="Eromancer.GameDB.AbilityList" preserve="nothing" serialized="true" />
+    <type fullname="Eromancer.SerializeableType" preserve="nothing" serialized="true" />
+    <type fullname="Eromancer.GameDB.DBUnlockTree/NodePlacement" preserve="nothing" serialized="true" />
+    <type fullname="Eromancer.GameDB.DBComboTree/NodeLayout" preserve="nothing" serialized="true" />
+    <type fullname="Eromancer.LocalizationString/Entry" preserve="nothing" serialized="true" />
+    <type fullname="Eromancer.GameDB.EromancerAnimation" preserve="nothing" serialized="true" />
+    <type fullname="Eromancer.ActorSpawnConfig" preserve="nothing" serialized="true" />
+    <type fullname="Eromancer.Combat.VisualDamageLevel" preserve="nothing" serialized="true" />
+    <type fullname="Eromancer.Lifetime" preserve="nothing" serialized="true" />
+    <type fullname="FloatRange" preserve="nothing" serialized="true" />
+    <type fullname="IntRange" preserve="nothing" serialized="true" />
+    <type fullname="Eromancer.AssetReferenceDBCategory" preserve="nothing" serialized="true" />
+    <type fullname="Eromancer.GameDB.ArgumentContainer" preserve="nothing" serialized="true" />
+    <type fullname="Eromancer.GameDB.DBUnlockNode/Rank" preserve="nothing" serialized="true" />
+    <type fullname="Eromancer.GameDB.DBUnlockNode/UnlockCost" preserve="nothing" serialized="true" />
+    <type fullname="Eromancer.GameDB.EffectItemLevelProgressionCurve" preserve="nothing" serialized="true" />
+    <type fullname="Eromancer.GameDB.EffectUpgradeLevelProgressionCurve" preserve="nothing" serialized="true" />
+    <type fullname="Eromancer.GameDB.EquipmentItemLevelProgressionCurve" preserve="nothing" serialized="true" />
+    <type fullname="Eromancer.GameDB.RarityProgressionCurve" preserve="nothing" serialized="true" />
+    <type fullname="Eromancer.Input.ActionAPL/BindingAPL" preserve="nothing" serialized="true" />
+    <type fullname="Eromancer.GameDB.ActorDebugSettings" preserve="nothing" serialized="true" />
+    <type fullname="Eromancer.GameDB.DBPlayer/ResourceEntry" preserve="nothing" serialized="true" />
+    <type fullname="Eromancer.GameDB.IntegerChanceProgressionCurve" preserve="nothing" serialized="true" />
+    <type fullname="Eromancer.GameDB.InputIconData" preserve="nothing" serialized="true" />
+    <type fullname="Eromancer.GameDB.DBSexScene/ActorRole" preserve="nothing" serialized="true" />
+    <type fullname="Eromancer.GameDB.DBSexScene/Part" preserve="nothing" serialized="true" />
+    <type fullname="Eromancer.GameDB.DBSexScene/PropActorRole" preserve="nothing" serialized="true" />
+    <type fullname="Eromancer.GameDB.DBSexScene/PropRole" preserve="nothing" serialized="true" />
+    <type fullname="Eromancer.ClothesBreakEffectData" preserve="nothing" serialized="true" />
+    <type fullname="Eromancer.GameDB.DBVisualEquipmentActor/DisplayThresholdOverrideData" preserve="nothing" serialized="true" />
+    <type fullname="Eromancer.GameDB.DBVisualEquipmentItem/Reference" preserve="nothing" serialized="true" />
+    <type fullname="Eromancer.GameDB.DBVisualEquipmentItem/StateConfig" preserve="nothing" serialized="true" />
+    <type fullname="Eromancer.GameDB.DBVisualEquipmentItem/ZoneConfig" preserve="nothing" serialized="true" />
+    <type fullname="Eromancer.GameDB.DBVisualEquipmentSlot/ItemsConfig" preserve="nothing" serialized="true" />
+    <type fullname="Eromancer.GameDB.DBVisualEquipments/ParticleEffectReference" preserve="nothing" serialized="true" />
+    <type fullname="Eromancer.GameDB.DBVisualEquipments/SoundEffectReference" preserve="nothing" serialized="true" />
+    <type fullname="Eromancer.GameDBManager/CategoryLoader" preserve="nothing" serialized="true" />
+    <type fullname="Eromancer.GameDBManager/CategoryReference" preserve="nothing" serialized="true" />
+    <type fullname="SemanticVersion" preserve="nothing" serialized="true" />
+    <type fullname="TimeSpanAPL" preserve="nothing" serialized="true" />
+    <type fullname="Eromancer.MapEventMapFlags" preserve="nothing" serialized="true" />
+    <type fullname="Eromancer.MapEventMissionFlags" preserve="nothing" serialized="true" />
+    <type fullname="Eromancer.MapEventUIFlags" preserve="nothing" serialized="true" />
+    <type fullname="Eromancer.ActorGFX/BukkakeZone" preserve="nothing" serialized="true" />
+    <type fullname="Eromancer.ActorGFX/Reference" preserve="nothing" serialized="true" />
+    <type fullname="Eromancer.ActorGFX/ReferenceGroup" preserve="nothing" serialized="true" />
+    <type fullname="Eromancer.ActorGFX/Rig" preserve="nothing" serialized="true" />
+    <type fullname="Eromancer.PureOnyx.BaseMenuItem/SubmitEvent" preserve="nothing" serialized="true" />
+    <type fullname="Eromancer.Combat.CombatContext" preserve="nothing" serialized="true" />
+    <type fullname="Eromancer.EnemyMapEventWave" preserve="nothing" serialized="true" />
+    <type fullname="Eromancer.LooterSpawnSettings" preserve="nothing" serialized="true" />
+    <type fullname="Eromancer.PropGFX/Rig" preserve="nothing" serialized="true" />
+    <type fullname="brumfx.MovementParticleEmitterOptions" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Eromancer.PureOnyx, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="AnimationMatSetter" preserve="all" />
+    <type fullname="AnimParamSetter" preserve="all" />
+    <type fullname="brumfx.ReflectionSystem" preserve="all" />
+    <type fullname="CausticsUnscaledTimeDriver" preserve="all" />
+    <type fullname="ChainLightning" preserve="all" />
+    <type fullname="Displacement" preserve="all" />
+    <type fullname="Eromancer.MeshDisplacementSetup" preserve="all" />
+    <type fullname="Eromancer.MeshDisplacementTracker" preserve="all" />
+    <type fullname="Eromancer.MeshDisplacementTrackerHandler" preserve="all" />
+    <type fullname="Eromancer.MissionLocatorTranslater" preserve="all" />
+    <type fullname="Eromancer.PlayerStageLivesIndicator" preserve="all" />
+    <type fullname="Eromancer.ProximityTrapTrigger" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.ActorStageInfoPanel" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.AmbushSpawner" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.DamageOverTime" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.DestroyAfter" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.ExplodingBarrel" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.FacingDirectionVisibilityController" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.FallingObjects" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.MovingTrap" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.RandomizeSprites" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.RepeatSpawner" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.ResizeObjects" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.ScaleRandomizer" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.StaticAmbushSpawner" preserve="all" />
+    <type fullname="Eromancer.PureOnyx.Trap" preserve="all" />
+    <type fullname="Eromancer.Rock" preserve="all" />
+    <type fullname="Eromancer.TextIndicatorAPL" preserve="all" />
+    <type fullname="Eromancer.TimerTrapTrigger" preserve="all" />
+    <type fullname="ImageWiggler" preserve="all" />
+    <type fullname="PureOnyx.VFX.LineRendererBetweenTransforms" preserve="all" />
+    <type fullname="SimpleSpriteRendererColorAnimator" preserve="all" />
+    <type fullname="ThrusterEffects" preserve="all" />
+    <type fullname="TmpUiOutlineSync" preserve="all" />
+    <type fullname="UiParent" preserve="all" />
+    <type fullname="ThrusterEffects/Thruster" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Unity.Addressables, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" preserve="all">
+    <type fullname="UnityEngine.AddressableAssets.Addressables" preserve="all" />
+  </assembly>
+  <assembly fullname="Unity.InputSystem, Version=1.14.2.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.InputSystem.UI.InputSystemUIInputModule" preserve="all" />
+  </assembly>
+  <assembly fullname="Unity.Postprocessing.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Rendering.PostProcessing.Bloom" preserve="all" />
+    <type fullname="UnityEngine.Rendering.PostProcessing.ChromaticAberration" preserve="all" />
+    <type fullname="UnityEngine.Rendering.PostProcessing.ColorGrading" preserve="all" />
+    <type fullname="UnityEngine.Rendering.PostProcessing.Grain" preserve="all" />
+    <type fullname="UnityEngine.Rendering.PostProcessing.MotionBlur" preserve="all" />
+    <type fullname="UnityEngine.Rendering.PostProcessing.PostProcessLayer" preserve="all" />
+    <type fullname="UnityEngine.Rendering.PostProcessing.PostProcessProfile" preserve="all" />
+    <type fullname="UnityEngine.Rendering.PostProcessing.PostProcessResources" preserve="all" />
+    <type fullname="UnityEngine.Rendering.PostProcessing.PostProcessVolume" preserve="all" />
+    <type fullname="UnityEngine.Rendering.PostProcessing.Vignette" preserve="all" />
+    <type fullname="UnityEngine.Rendering.PostProcessing.FastApproximateAntialiasing" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.PostProcessing.Fog" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.PostProcessing.HistogramMonitor" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.PostProcessing.LightMeterMonitor" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.PostProcessing.PostProcessDebugLayer" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.PostProcessing.PostProcessDebugLayer/OverlaySettings" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.PostProcessing.SubpixelMorphologicalAntialiasing" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.PostProcessing.TemporalAntialiasing" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.PostProcessing.VectorscopeMonitor" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.PostProcessing.WaveformMonitor" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.PostProcessing.BoolParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.PostProcessing.ColorParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.PostProcessing.FloatParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.PostProcessing.GradingModeParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.PostProcessing.IntParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.PostProcessing.PostProcessResources/ComputeShaders" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.PostProcessing.PostProcessResources/SMAALuts" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.PostProcessing.PostProcessResources/Shaders" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.PostProcessing.Spline" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.PostProcessing.SplineParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.PostProcessing.TextureParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.PostProcessing.TonemapperParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.PostProcessing.Vector2Parameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.PostProcessing.Vector4Parameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.PostProcessing.VignetteModeParameter" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Unity.ResourceManager, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" preserve="all">
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.AssetBundleProvider" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.BundledAssetProvider" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.InstanceProvider" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.SceneProvider" preserve="all" />
+  </assembly>
+  <assembly fullname="Unity.TextMeshPro, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="TMPro.TextMeshPro" preserve="all" />
+    <type fullname="TMPro.TextMeshProUGUI" preserve="all" />
+    <type fullname="TMPro.TMP_FontAsset" preserve="all" />
+    <type fullname="TMPro.FaceInfo_Legacy" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.FontAssetCreationSettings" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.KerningTable" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_Character" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_FontFeatureTable" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_FontWeightPair" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.VertexGradient" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.GlyphAnchorPoint" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.LigatureSubstitutionRecord" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.MarkPositionAdjustment" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.MarkToBaseAdjustmentRecord" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Unity.Timeline, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Timeline.AudioPlayableAsset" preserve="all" />
+    <type fullname="UnityEngine.Timeline.AudioTrack" preserve="all" />
+    <type fullname="UnityEngine.Timeline.ControlPlayableAsset" preserve="all" />
+    <type fullname="UnityEngine.Timeline.ControlTrack" preserve="all" />
+    <type fullname="UnityEngine.Timeline.MarkerTrack" preserve="all" />
+    <type fullname="UnityEngine.Timeline.SignalAsset" preserve="all" />
+    <type fullname="UnityEngine.Timeline.SignalEmitter" preserve="all" />
+    <type fullname="UnityEngine.Timeline.SignalReceiver" preserve="all" />
+    <type fullname="UnityEngine.Timeline.SignalTrack" preserve="all" />
+    <type fullname="UnityEngine.Timeline.TimelineAsset" preserve="all" />
+    <type fullname="UnityEngine.Timeline.AudioClipProperties" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Timeline.AudioMixerProperties" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Timeline.MarkerList" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Timeline.SignalReceiver/EventKeyValue" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Timeline.TimelineAsset/EditorSettings" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Timeline.TimelineClip" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="UnityEditor.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEditor.Audio.AudioMixerSnapshotController" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.AIModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.AI.NavMeshData" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.AnimationModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Animation" preserve="all" />
+    <type fullname="UnityEngine.AnimationClip" preserve="all" />
+    <type fullname="UnityEngine.Animations.AimConstraint" preserve="all" />
+    <type fullname="UnityEngine.Animations.PositionConstraint" preserve="all" />
+    <type fullname="UnityEngine.Animator" preserve="all" />
+    <type fullname="UnityEngine.Avatar" preserve="all" />
+    <type fullname="UnityEngine.RuntimeAnimatorController" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.AudioModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Audio.AudioMixer" preserve="all" />
+    <type fullname="UnityEngine.Audio.AudioMixerGroup" preserve="all" />
+    <type fullname="UnityEngine.AudioClip" preserve="all" />
+    <type fullname="UnityEngine.AudioListener" preserve="all" />
+    <type fullname="UnityEngine.AudioSource" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Camera" preserve="all" />
+    <type fullname="UnityEngine.ComputeShader" preserve="all" />
+    <type fullname="UnityEngine.Cubemap" preserve="all" />
+    <type fullname="UnityEngine.FlareLayer" preserve="all" />
+    <type fullname="UnityEngine.GameObject" preserve="all" />
+    <type fullname="UnityEngine.Light" preserve="all" />
+    <type fullname="UnityEngine.LightingSettings" preserve="all" />
+    <type fullname="UnityEngine.LightmapSettings" preserve="all" />
+    <type fullname="UnityEngine.LightProbes" preserve="all" />
+    <type fullname="UnityEngine.LineRenderer" preserve="all" />
+    <type fullname="UnityEngine.Material" preserve="all" />
+    <type fullname="UnityEngine.Mesh" preserve="all" />
+    <type fullname="UnityEngine.MeshFilter" preserve="all" />
+    <type fullname="UnityEngine.MeshRenderer" preserve="all" />
+    <type fullname="UnityEngine.MonoBehaviour" preserve="all" />
+    <type fullname="UnityEngine.Object" preserve="all" />
+    <type fullname="UnityEngine.Projector" preserve="all" />
+    <type fullname="UnityEngine.RectTransform" preserve="all" />
+    <type fullname="UnityEngine.RenderSettings" preserve="all" />
+    <type fullname="UnityEngine.Shader" preserve="all" />
+    <type fullname="UnityEngine.SkinnedMeshRenderer" preserve="all" />
+    <type fullname="UnityEngine.Sprite" preserve="all" />
+    <type fullname="UnityEngine.SpriteRenderer" preserve="all" />
+    <type fullname="UnityEngine.TextAsset" preserve="all" />
+    <type fullname="UnityEngine.Texture2D" preserve="all" />
+    <type fullname="UnityEngine.Texture3D" preserve="all" />
+    <type fullname="UnityEngine.TrailRenderer" preserve="all" />
+    <type fullname="UnityEngine.Transform" preserve="all" />
+    <type fullname="UnityEngine.Events.ArgumentCache" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Events.PersistentCallGroup" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Events.PersistentListenerMode" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Events.UnityEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.RectOffset" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.ExposedReference`1" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="UnityEngine.DirectorModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Playables.PlayableDirector" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.ParticleSystemModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.ParticleSystem" preserve="all" />
+    <type fullname="UnityEngine.ParticleSystemRenderer" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.Physics2DModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.EdgeCollider2D" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.PhysicsModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.BoxCollider" preserve="all" />
+    <type fullname="UnityEngine.CapsuleCollider" preserve="all" />
+    <type fullname="UnityEngine.MeshCollider" preserve="all" />
+    <type fullname="UnityEngine.PhysicsMaterial" preserve="all" />
+    <type fullname="UnityEngine.Rigidbody" preserve="all" />
+    <type fullname="UnityEngine.SphereCollider" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.TextRenderingModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Font" preserve="all" />
+    <type fullname="UnityEngine.TextMesh" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.EventSystems.EventSystem" preserve="all" />
+    <type fullname="UnityEngine.EventSystems.StandaloneInputModule" preserve="all" />
+    <type fullname="UnityEngine.UI.CanvasScaler" preserve="all" />
+    <type fullname="UnityEngine.UI.ContentSizeFitter" preserve="all" />
+    <type fullname="UnityEngine.UI.GraphicRaycaster" preserve="all" />
+    <type fullname="UnityEngine.UI.GridLayoutGroup" preserve="all" />
+    <type fullname="UnityEngine.UI.HorizontalLayoutGroup" preserve="all" />
+    <type fullname="UnityEngine.UI.Image" preserve="all" />
+    <type fullname="UnityEngine.UI.InputField" preserve="all" />
+    <type fullname="UnityEngine.UI.LayoutElement" preserve="all" />
+    <type fullname="UnityEngine.UI.Mask" preserve="all" />
+    <type fullname="UnityEngine.UI.Outline" preserve="all" />
+    <type fullname="UnityEngine.UI.Scrollbar" preserve="all" />
+    <type fullname="UnityEngine.UI.ScrollRect" preserve="all" />
+    <type fullname="UnityEngine.UI.Shadow" preserve="all" />
+    <type fullname="UnityEngine.UI.Slider" preserve="all" />
+    <type fullname="UnityEngine.UI.Text" preserve="all" />
+    <type fullname="UnityEngine.UI.VerticalLayoutGroup" preserve="all" />
+    <type fullname="UnityEngine.UI.AnimationTriggers" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.ColorBlock" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.FontData" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.MaskableGraphic/CullStateChangedEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.Navigation" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.Slider/SliderEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.SpriteState" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.InputField/EndEditEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.InputField/OnChangeEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.InputField/SubmitEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.ScrollRect/ScrollRectEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.Scrollbar/ScrollEvent" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="UnityEngine.UIModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Canvas" preserve="all" />
+    <type fullname="UnityEngine.CanvasGroup" preserve="all" />
+    <type fullname="UnityEngine.CanvasRenderer" preserve="all" />
+  </assembly>
+  <assembly fullname="Sirenix.Serialization">
+    <type fullname="Sirenix.Serialization.SerializationData" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="UnityEngine.TextCoreFontEngineModule">
+    <type fullname="UnityEngine.TextCore.FaceInfo" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.TextCore.Glyph" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.TextCore.GlyphMetrics" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.TextCore.GlyphRect" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.TextCore.LowLevel.GlyphAdjustmentRecord" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.TextCore.LowLevel.GlyphPairAdjustmentRecord" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.TextCore.LowLevel.GlyphValueRecord" preserve="nothing" serialized="true" />
+  </assembly>
+</linker>

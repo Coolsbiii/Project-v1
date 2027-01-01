@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "already_installed": false,
+ "version": "m3-strand-a plugin-0.3.1",
+ "game": "C:\\Users\\anton\\Downloads\\PURE ONYX_0.150.0",
+ "dest": "C:\\Users\\anton\\Downloads\\PURE ONYX_0.150.0\\BepInEx\\plugins\\OnyxPassthrough\\OnyxPassthrough.dll",
+ "old_sha256": null,
+ "new_sha256": "6fe73136964f16db3cc5aa0210066c84d6263925469f4257dfce4d7285172096",
+ "new_bytes": 50176,
+ "parked_old_dll": null,
+ "next": "start Pure Onyx, check BepInEx/LogOutput.log for 'onyx-passthrough alive v0.3.1', probe_scene, then udp_stream.py + overlay"
+}
