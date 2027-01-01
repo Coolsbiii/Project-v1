@@ -4,8 +4,10 @@ Goal: push the AssParade clone from 718 to as close to the full 1097 as the free
 every scene FULL LENGTH (30:00+), NO duplicates, NO compilations. Preview:
 https://assparade-nkbq--preview.freemilk.app · repo Coolsbiii/AssParade (public web_app).
 
-State at end of shift: **935 published (85% of 1097), unique ids/titles, 0 compilations.**
-Live data at 55ec2d8 = 935.
+State at end of shift: **937 published (85% of 1097), unique ids/titles, 0 compilations.**
+Live data at c644d70 (CI run 39, generated 01:36Z) = 937; run 38 at 7781286 hit 938 but carried false
+PornOne sources (generic titles), fixed by the gate in c622543. Run 39: +9 added, −7 dropped (pt/mg/ph/ps
+host churn), 4 new PornOne-only scenes (9182011, 9137701, 9140851, 9140601) + 1 extra po source (9150231).
 
 ## 2026-12-31 shift 2 — "every official scene"
 
@@ -20,12 +22,21 @@ Live data at 55ec2d8 = 935.
 - [x] tnaflix: 60-page keyword walk, 2-page per-name search, per-title sweep (exact card durations).
 - [x] catalog.py: refuses a degraded API answer (740 rows / all runtimes 0) and keeps the cached 1097.
 - [x] status.json: `relaxed` near-miss report (what a wider window would still find).
+- [x] pornone.com host (kind po; search cards + per-title sweep only, PO_SLACK_S 20; watch page signed
+      `<source>` mp4, server PO_MAX_BYTES 1 MB, Host rank 4). +6 scenes in local simulation (9182011,
+      8857561, 9137701, 9140851, 9140601, 9145501). NO per-performer sweep: PornOne search is loose and
+      unrelated uploads collide with studio runtimes (false matches).
+- [x] PornOne match gate (match.py `_po_cover_ok`, PO_MIN_COVER 0.6): a PornOne card's slug
+      words must cover the studio title (raw words, 4-letter stem fuzzy). Run 38 (no gate) showed
+      why: generic PornOne titles ("big ass", "fuck ass", "sweet ass") rode runtime coincidences
+      onto unrelated scenes. Run 39 (c622543) rebuilt clean: po used by 5 scenes, all plausible
+      (9182011, 9137701, 9140851, 9140601 sole; 9150231 extra).
 
-## Still open (next shifts) — 162 scenes
+## Still open (next shifts) — 160 scenes
 
-- 150 long missing: 2005 16, 2006 25, 2007 19, 2008 15, 2009 21, 2010 5, 2011 6, 2012 8, 2014 3, 2016 6,
+- 148 long missing: 2005 16, 2006 25, 2007 19, 2008 15, 2009 21, 2010 5, 2011 6, 2012 8, 2014 3, 2016 6,
   2017 7, 2022 10, 2025 7, 2026 5, rest 1-2. Plus 12 rows whose studio runtime is still missing (dur=1).
-- Leads not yet built: SpankBang / Nuvid / SunPorno / PornDoe / PornOne sweeps; pussyspace `f=dur` longest-first
+- Leads not yet built: SpankBang (title sweep gave only +1 dubious; full name sweep ~16k watch fetches too slow) / Nuvid / SunPorno / PornDoe (both 0 new) sweeps; pussyspace `f=dur` longest-first
   listing and `/ass-parade/` category (2,004 items); lower relaxed bar on cast-in-title (sim .3) — riskier;
   the 12 dur-1 scenes need a runtime source (official page 404s from runner).
 - 403 from runners: hqporner, allpornstream, pornstellar; pussyspace 403 on some runner IPs (AWS), fine on Azure.
