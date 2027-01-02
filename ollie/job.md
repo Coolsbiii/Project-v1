@@ -126,3 +126,11 @@ NEXT:
 - [x] Redo: grounding with NaN/Infinity guards. Camera samples all steps first (poses models), then uses union bounding box of mounted actors. Fill ~70%. No re-frame on step changes. Glow hide re-added with ^Glow$ pattern.
 - [x] Pushed + deployed (pages run 53273282829 SUCCESS). Public verified: viewer.js has grounding + fillFactor, modelprep.js has Glow.
 - [x] NOTHING OPEN for this pass.
+
+## RUNNING 2027-01-02 — Pure Onyx pass 10 (camera robust) — DONE
+- [x] Rewrote mountScene camera: visible meshes only (fitBounds), step 0 static pose (no sampling), clamp scale to ~1.8 if height <0.1 or >100, distance from body height/width, near=dist/100, far=dist*10, camera on +Z looking at body centre.
+- [x] Grounding uses fitBounds (visible meshes only).
+- [x] Diagnostics: data attributes on holder (camPos, camTarget, dist, near, far, bboxMin, bboxMax, bboxSize, castScale).
+- [x] Bumped cache bust to v=227.
+- [x] Pushed + deployed (pages run 53274430369 SUCCESS). Public verified.
+- [x] NOTHING OPEN for this pass.
