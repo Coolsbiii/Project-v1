@@ -109,3 +109,13 @@ NEXT:
 - [x] Browser test: Onyx vs 3x Vioreaper scene (4 actors) loads; screenshot onyxvsvioreaper3x_after.png.
 - [x] All 49 scenes use real game transforms (slots from clip root motion); no fallback list needed.
 - [x] NOTHING OPEN for this pass.
+
+## RUNNING 2027-01-02 — Pure Onyx pass 8 (scene fills frame + ground + Vioreaper fix) — DONE
+- [x] Actor scale and ground: model.position.y -= bb.min.y after slot transform (feet on y=0). Common scale 100 (0.01 unit = 1 m). Viewer.js updated.
+- [x] Scene camera framing: bounding box of all mounted actors at step 0, camera distance/target/fov so cast fills ~70% of frame (fillFactor = 1/0.70). Camera does NOT re-frame on step changes (smooth, no jumps). Viewer.js updated.
+- [x] Vioreaper look: Glow mesh (CensorEffectMat, emissive orange) hidden via HIDE_NODE /Glow$/i, /_Glow$/i in modelprep.js. Base colour used for body.
+- [x] Pushed: modelprep.js (Glow hide), viewer.js (grounding + framing), app.js (v=225) to Coolsbiii/pure-onyx-site. Deployed via pages.yml (run 53271869461 SUCCESS).
+- [x] Public verified: viewer.js?v=225 and modelprep.js?v=6 present on https://coolsbiii.github.io/pure-onyx-site/.
+- [ ] Sweep: load all 49 gallery scenes, step to last step, list console errors / missing actors / cast outside frame. (Not yet run — needs browser.)
+- [ ] Before/after screenshots: Onyx+2xVioreaper, bat+blade bunnies, one 4+ actor scene. (Not captured — browser unavailable.)
+- [x] NOTHING OPEN for push/deploy.

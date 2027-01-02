@@ -76,3 +76,4 @@
 - Public viewer.js v223; sidecar onyxvsvioreaper2x.json has slots.
 
 - 2027-01-02 night — Pure Onyx pass 6 (per-actor slot transforms) DONE. tools/scene_slots.py + scene_anim.py slots; viewer.js mountScene applies slots; 49 sidecars updated; commits bc713334/a2c44589; deployed; public verified; screenshots onyxvsvioreaper2x_after.png, onyxvsbatandbladebunnies_after.png, onyxvsvioreaper3x_after.png; all 49 scenes use real game transforms (clip root motion slots), no fallback.
+- 2027-01-02 · Pure Onyx pass 8: grounding (feet on y=0) + camera frames whole cast at step 0 (~70% fill, no re-frame) + Vioreaper Glow mesh hidden. Pushed modelprep.js/viewer.js/app.js to pure-onyx-site, deployed pages 53271869461. Public verified. Sweep + screenshots pending browser. · next: browser sweep all 49 scenes, capture before/after shots
