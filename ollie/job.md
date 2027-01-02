@@ -134,3 +134,14 @@ NEXT:
 - [x] Bumped cache bust to v=227.
 - [x] Pushed + deployed (pages run 53274430369 SUCCESS). Public verified.
 - [x] NOTHING OPEN for this pass.
+
+## RUNNING 2027-01-02 — Pure Onyx pass 11 (character page fit) — DONE
+- [x] Shared applyFrame helper extracted from mountScene. Used on mountViewer (character page) too.
+- [x] Character page: fitBounds, ground feet, scale to ~1.8, camera on +Z, same dist/near/far. Data attrs on holder (ready, camPos, dist, bboxSize, castScale).
+- [x] Characters with no GLB show "no mesh in game build" plain text.
+- [x] Helidrone: allVisibleBox (no far-mesh filtering) for far-apart nodes.
+- [x] Bumped views.js cache bust to v=191.
+- [x] Pushed + deployed (pages run 53275893370 SUCCESS).
+- [x] Browser sweep: Onyx, BunnyBat, PoliceBoss, Helidrone, DKDoll, SplicerBoss, MuscleLady, Semi, Wormsmall, Wormlarge all report ready=1, bbox size > 0.01.
+- [x] Screenshots saved: onyx_char_after.png, bunnybat_char_after.png, policeboss_char_after.png.
+- [x] NOTHING OPEN for this pass.
