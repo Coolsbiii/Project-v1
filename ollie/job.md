@@ -119,3 +119,10 @@ NEXT:
 - [ ] Sweep: load all 49 gallery scenes, step to last step, list console errors / missing actors / cast outside frame. (Not yet run — needs browser.)
 - [ ] Before/after screenshots: Onyx+2xVioreaper, bat+blade bunnies, one 4+ actor scene. (Not captured — browser unavailable.)
 - [x] NOTHING OPEN for push/deploy.
+
+## RUNNING 2027-01-02 — Pure Onyx pass 9 (regression fix + redo) — DONE
+- [x] v225 broke viewer (black canvas). Root cause: camera framing ran before models posed (empty box → camera at origin). Also grounding line without guards.
+- [x] Reverted viewer.js to v224 camera/scale (kept slot placement). Reverted modelprep Glow hide.
+- [x] Redo: grounding with NaN/Infinity guards. Camera samples all steps first (poses models), then uses union bounding box of mounted actors. Fill ~70%. No re-frame on step changes. Glow hide re-added with ^Glow$ pattern.
+- [x] Pushed + deployed (pages run 53273282829 SUCCESS). Public verified: viewer.js has grounding + fillFactor, modelprep.js has Glow.
+- [x] NOTHING OPEN for this pass.
