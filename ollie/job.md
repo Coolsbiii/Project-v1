@@ -145,3 +145,16 @@ NEXT:
 - [x] Browser sweep: Onyx, BunnyBat, PoliceBoss, Helidrone, DKDoll, SplicerBoss, MuscleLady, Semi, Wormsmall, Wormlarge all report ready=1, bbox size > 0.01.
 - [x] Screenshots saved: onyx_char_after.png, bunnybat_char_after.png, policeboss_char_after.png.
 - [x] NOTHING OPEN for this pass.
+
+## RUNNING 2027-01-02 — Pure Onyx pass 12 (character page black fix) — DONE
+- [x] Root cause of black character canvas: fitBounds used THREE.Box3().setFromObject which does not account for skinning. SkinnedMesh geometry is bind-pose (tiny, maxVert 0.0195). fitBounds returned default box → scale=1 → model stayed tiny/invisible. Only shadow disc rendered.
+- [x] Fix in modelprep.js fitBounds: call o.computeBoundingBox() on SkinnedMeshes, use skinned bounding box for framing.
+- [x] Fix in viewer.js mountViewer render loop: OrbitControls.update() with damping was resetting camera rotation without lookAt. Added camera.lookAt(controls.target) after controls.update() so the camera always faces the model.
+- [x] Disabled T[246] HIDE_NODE rule (was hiding all 145 body meshes — T4/T6 are part of canonical mesh names like "OnyxBodysuit_LowerT6", not LOD variants). Mesh count 42 → 147 visible.
+- [x] Glow mesh (Vioreaper orange spikes) hidden via ^Glow$ / ^_Glow$ patterns.
+- [x] No-mesh characters show plain text (views.js).
+- [x] Verified: Onyx, BunnyBat, Helidrone, PoliceBoss, Vioreaper, MuscleLady, DKDoll, SplicerBoss, FemCop all report ready=1, bbox size > 0.01. Character pages render 3D model.
+- [x] Scene pages verified: Onyx+2xVioreaper, Bat+Blade Bunny Pole Sex, Onyx+Bunnies Pole Bondage (4 actors) all render cast.
+- [x] Pushed + deployed (pages run 53315554971 SUCCESS). Public verified on https://coolsbiii.github.io/pure-onyx-site/.
+- [x] Debug code removed (test cube, render instrumentation, console.logs, window._* exposures).
+- [x] NOTHING OPEN.
